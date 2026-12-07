@@ -1,0 +1,171 @@
+*,
+*::before
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f6f4f0;
+    padding: 0;
+    font-family: '-apple-system', BlinkMacSystemFont, 'Segoe UI', Roboto,  sans-serif;
+    color: #24221f;
+    line-height: 1.6em;
+}
+.site-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 48px;
+    border-bottom: #24221f solid #e3ded5;
+}
+.brand-logo{
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #24221f;
+    text-decoration: none;
+    letter-spacing: 0.04em;
+}
+.site-nav{
+    display: flex;
+    gap: 28px;
+}
+.site-nav a{
+    text-decoration: none;
+    color: #24221f;
+    font-size: 0.95rem;
+}
+
+.hero {
+    text-align: center;
+    padding: 96px 24px 80px;
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.hero-title {
+    font-size: 2.75rem;
+    font-weight: 500;
+    line-height: 1.15;
+    margin: 0 0 16px;
+    letter-spacing: -0.02em;
+}
+
+.hero-subtitle {
+    font-size: 1.1rem;
+    margin: 0 0 32px;
+    color: #5c574f;
+}
+
+.hero-button{
+    display: inline-block;
+    padding: 12px 28px;
+    color: #24221f;
+    text-decoration: none;
+    font-size: 0.9rem;
+    border: 1px solid #24221f;
+    letter-spacing: 0.04em;
+    transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+}
+
+.hero-button:hover{
+    background-color: #24221f;
+    color: #f6f4f0;
+}
+
+.lookbook-section{
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 40px 24px 96px;
+}
+
+.section-heading{
+    font-size: 1.75rem;
+    font-weight: 500;
+    margin: 0 0 8px;
+}
+
+.section-intro{
+    color: #5c574f;
+    margin: 0 0 40px;
+}
+
+.lookbook-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+}
+
+.room-card{
+    background-color: #ffffff;
+    border: 1px solid #e3ded5;
+}
+
+.room-card img{
+    width: 100%;
+    display: block;
+    object-fit: cover;
+    height: 260px;
+}
+
+.room-card-content{
+    padding: 20px 24px 24px;
+}
+
+.room-card-title{
+    font-size: 1.15rem;
+    font-weight: 500;
+    margin: 0 0 8px;
+}
+
+.room-card-description{
+    font-size: 0.95rem;
+    color: #5c574f;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .lookbook-grid{
+        grid-template-columns: ( 1fr);
+    }
+
+    .site-header{
+        flex-direction: column;
+        gap: 16px;
+        padding: 20px 24px;
+    }
+
+    .hero-title{
+        font-size: 2rem;
+    }
+}
+
+.site-footer{
+    background-color: #24221f;
+    color: #5c574f;
+    text-align: center;
+    padding: 32px 24px;
+    font-size: 0.85rem;
+    border-top: 1px solid #e3ded5;
+}
+
+.philosophy-section,
+.contact-section {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 72px 24px ;
+    text-align: center;
+    border-top: 1px solid #e3ded5;
+}
+
+.philosophy-content,
+.contact-text {
+    font-size: 1.05rem;
+    color: #5c574f;
+    margin: 16px 0 28px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
